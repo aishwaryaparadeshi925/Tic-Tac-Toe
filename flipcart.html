@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flipkart Navbar</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    /* Navbar container */
+    .navbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background-color: #2874f0; /* Flipkart blue */
+      padding: 10px 20px;
+      color: white;
+    }
+
+    /* Logo */
+    .navbar .logo {
+      font-size: 22px;
+      font-weight: bold;
+      color: #fff;
+      text-decoration: none;
+    }
+
+    /* Search bar */
+    .navbar .search-container {
+      flex: 1;
+      margin: 0 20px;
+      display: flex;
+    }
+
+    .navbar input[type="text"] {
+      width: 100%;
+      padding: 8px;
+      border: none;
+      border-radius: 2px 0 0 2px;
+      outline: none;
+    }
+
+    .navbar button {
+      padding: 8px 12px;
+      border: none;
+      background-color: #ff9f00; /* Flipkart yellow */
+      color: white;
+      border-radius: 0 2px 2px 0;
+      cursor: pointer;
+    }
+
+    /* Links */
+    .navbar .nav-links {
+      display: flex;
+      gap: 20px;
+    }
+
+    .navbar .nav-links a {
+      color: white;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    .navbar .nav-links a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="navbar">
+    <a href="#" class="logo">Flipkart</a>
+
+    <div class="search-container">
+      <input type="text" placeholder="Search for products, brands and more">
+      <button>Search</button>
+    </div>
+
+    <div class="nav-links">
+      <a href="#">Login</a>
+      <a href="#">Cart</a>
+      <a href="#">Become a Seller</a>
+    </div>
+  </div>
+
+</body>
+</html>

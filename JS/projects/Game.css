@@ -1,0 +1,110 @@
+/* Universal Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Page Frame Structure */
+body {
+    background-color: cadetblue;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden; /* Fixed: Prevents unwanted window scrolling behavior */
+    padding: 10px;
+}
+
+h1 {
+    color: #ffffc7;
+    font-size: 2.5rem;
+    margin-bottom: 5px;
+}
+
+/* Fixed: Centers the grid container framework accurately on screen */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px 0;
+}
+
+/* 3x3 Responsive Playing Board Box Grid */
+.game {
+    height: 50vmin; /* Adjusted slightly smaller to guarantee button fitment */
+    width: 50vmin;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5vmin;
+}
+
+/* Playing Grid Box Pieces Styles */
+.box {
+    height: 15vmin;
+    width: 15vmin;
+    border-radius: 1rem;
+    border: none;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+    font-size: 7vmin;
+    font-weight: bold;
+    background-color: #ffffc7;
+    cursor: pointer;
+    transition: 0.1s ease;
+}
+
+.box:hover {
+    background-color: #fafaad;
+    transform: scale(1.02);
+}
+
+/* Control Navigation Buttons Setup */
+#reset-btn, #new-btn {
+    padding: 0.75rem 1.75rem;
+    font-size: 1.1rem;
+    background-color: #191913;
+    color: aliceblue;
+    border-radius: 0.7rem;
+    border: none;
+    cursor: pointer;
+    transition: 0.2s ease;
+    margin-top: 10px;
+}
+
+#reset-btn:hover, #new-btn:hover {
+    background-color: #ffffc7;
+    color: #191913;
+}
+
+/* Fixed: Styled the winner card message banner to fit inside screen borders neatly */
+.msg-container {
+    background-color: rgba(25, 25, 19, 0.9); /* Opaque background card drop */
+    padding: 15px 25px;
+    border-radius: 1rem;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    max-width: 90vw;
+}
+
+/* Fixed: Downscaled massive typography size values */
+#msg {
+    color: #ffffc7;
+    font-size: 1.8rem; 
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+/* Component Toggles Utility States */
+.hide {
+    display: none !important;
+}

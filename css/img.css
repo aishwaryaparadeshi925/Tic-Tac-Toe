@@ -1,0 +1,31 @@
+div{
+    width: 800px;
+    height: 300px;
+    background-color:lightpink;
+    background-size: 100vw 100vh;
+}
+
+#Demo{
+    width: 800px;
+    height: 400px;
+    background-image:url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQV51nrlqlXe8Xb6U_5kp7zpQatxNoWU-T1-Q&s"),url("https://img.freepik.com/free-vector/cute-cartoon-panda-eating-bamboo-vector-illustration_1308-185026.jpg?semt=ais_user_personalization&w=740&q=80"),url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUTjoJYMQ5Gv78RW2HrjM1gArxqqCDZJ4AAw&s") ;
+    background-position: center,center left,center right;
+    background-size: 250px 400px;
+    background-repeat: no-repeat;
+
+}
+
+
+#Demo1{
+    width: 800px;
+    height: 400px;
+    background-image: url("https://www.fotawildlife.ie/cdn/shop/articles/Red_panda_names_web_1_ff8597e4-ab7f-4030-9929-d707f19f77bc.jpg?v=1758097270&width=2048"),url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0rKQ2poiblS1ZzcHYV-vM_9V0w60DH9ziRw&s"),url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIaInRAT39QGZoLzAvDq9VBqykDR9LJu2BKg&s"),url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0HQ2RDb5nhqK4lFdM4h8_3m6YMEgCwMve4A&s");
+    background-size: 150px 200px;
+    background-repeat: no-repeat;
+    background-position: center left,center right,200px 150px, 400px 150px;
+}
+h1{
+    text-align: center;
+    display: flex;
+    
+}

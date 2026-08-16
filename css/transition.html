@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    h1{
+        text-align: center;
+        text-shadow: 5px 5px 5px;
+    }
+    body{
+        background-color:burlywood;
+    }
+
+    body>div:nth-child(3)
+    {
+        height: 500px;
+        width: 500px;
+        background-color: black;
+        position:relative;
+        left: 500px;
+    
+    }
+    body>div:nth-child(3)>button
+    {
+        padding:10px  50px;
+        position:absolute;
+        right: 150px;top: 250px;
+        /* transition-property: background-color,color;
+        transition-duration: 5s,7s;
+        transition-timing-function: linear linear;
+        transition-delay: 0s,0s; */
+
+        transition:background-color 5s linear 0s , color 7s linear 0s;
+
+        /* transition: all  5s linear os; */
+
+    }
+    body>div:nth-child(3)>button:hover
+    {
+        background-color: aqua;
+        color:brown;
+        cursor: pointer;
+        padding: 20px 100px;
+         transform: rotate(360deg);
+        
+         transform: rotate(360deg);
+         transform: translateX(400px);
+         transform: translateY(300px);
+        transform: scaleX(2);
+        transform: scaleY(2);
+        transform: skewX(80deg);
+        transform: skewY(40px);
+        transform: translateX(200px) rotate(360deg);
+
+
+    }
+    body>div:nth-child(3):hover
+    {   background-color: blueviolet;
+        transition-property: background-color,color;
+        transition-duration: 7s,7s;
+        transition-timing-function: linear linear;
+        transition-delay: 0s,0s; 
+       
+    }
+
+</style>
+<body>
+    <h1>Transition in Css</h1>
+    <hr>
+    <div>
+        <button>Register</button>
+    </div>
+    
+</body>
+</html>
