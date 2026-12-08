@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        body{
+            background-color:cadetblue;
+        }
+        body>div{
+            height: 100vh;
+            width: 100vw;
+            background-image: url("https://png.pngtree.com/png-vector/20241113/ourmid/pngtree-blue-simple-cute-cartoon-cloud-png-image_14388581.png"),url("https://png.pngtree.com/png-vector/20241113/ourmid/pngtree-blue-simple-cute-cartoon-cloud-png-image_14388581.png"),url("https://png.pngtree.com/png-vector/20241113/ourmid/pngtree-blue-simple-cute-cartoon-cloud-png-image_14388581.png") ;
+            background-size: 300px 300px;
+            background-repeat: no-repeat;
+            background-position: center, center left, center right;
+            align-items:flex-start;
+            position: absolute;
+            bottom: 200px;
+            animation-name: cloud;
+            animation-duration: 4s;
+            animation-delay: 0s;
+            animation-iteration-count: 5;
+            animation-direction: alternate;
+            animation-timing-function: linear;
+            
+        }
+        @keyframes Cloud{
+            from{
+                left: 0px;
+            }
+            to{
+              left: 30px;
+            }
+         }
+        body>div:nth-child(2){
+            background-image: url("https://static.vecteezy.com/system/resources/thumbnails/013/834/188/small/empty-straight-road-top-aerial-view-highway-with-marking-seamless-roadway-horizontal-template-carriageway-element-of-city-map-vector.jpg");
+           height:300px;
+           width:1500px;
+            background-repeat: no-repeat;
+            background-size: 100vw 500PX;
+            top: 450px;
+            animation-name: road;
+            animation-duration: 4s;
+            animation-delay: 0s;
+            animation-iteration-count: 5;
+            animation-direction: normal;
+        
+        }
+         /* @keyframes road{
+            from{
+                left: 20px;
+            }
+            to{
+              left: 100px;
+            }
+         } */
+
+         body>div:nth-child(3){
+            background-image: url("https://wallpapers.com/images/hd/cartoon-car-vector-image-png-msg32-6csvcn4yzkwbk82v.png");
+            background-size:200px 300px ;
+            top: 200px;
+            left: 500px;
+            position: relative;
+            animation-name: car;
+            animation-duration: 4s;
+            animation-delay: 0s;
+            animation-iteration-count: 5;
+            animation-direction: normal;
+            
+        }
+         @keyframes car{
+            from{
+                left: 0px;
+            }
+            to{
+              left: 900px;
+            }
+         }
+        body>div:nth-child(4)
+        {background-image: url("https://shop.yamaha-motor-india.com/cdn/shop/files/METALLIC_SILVER_CYAN_1200x.webp?v=1754026443");
+         background-size: 150px 100px;
+         top: 200px;
+        right: 200px;
+        animation-name:bike;
+            animation-duration: 4s;
+            animation-delay: 0s;
+            animation-iteration-count: 5;
+            animation-direction: normal;
+        } 
+         @keyframes bike{
+            from{
+                left: 100px;
+            }
+            to{
+              left: 500px;
+            }
+         }
+        body>div:nth-child(5)>i:first-child{
+            background-size: 20px 15px;
+            top: 300px;
+            animation-name: bird;
+            animation-duration: 4s;
+            animation-delay: 0s;
+            animation-iteration-count: 5;
+            animation-direction: normal;
+            animation-timing-function: linear;
+
+
+        }
+         @keyframes bird{
+            from{
+                position: absolute;
+                left:0px;
+            }
+            to{
+                position: relative;
+                left: 100px;
+            }
+         }
+
+    </style>
+</head>
+<body>
+    <div>
+
+    </div>
+    <div>
+
+    </div>
+    <div>
+
+    </div>
+    <div>
+
+    </div>
+    <div>
+                <i class="fa-solid fa-crow" style="color: rgb(205, 212, 207);"></i>
+    </div>
+    
+</body>
+</html>

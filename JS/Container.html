@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #gparent{
+            height: 400px;
+            width: 400px;
+            background-color: red;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border: 2px solid black;
+        }
+        #Parent{
+            height: 300px;
+            width: 300px;
+            background-color: blue;
+            display: flex;
+            justify-content:center;
+            align-items:center;
+            border: 2px solid black;
+
+        }
+        #Child{
+            height: 200px;
+            width: 200px;
+            background-color: blueviolet;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border:2px solid  black;
+        }
+    </style>
+
+</head>
+<body>
+    <div id="gparent">
+        <div id="Parent">
+        <div id="Child"></div>
+    </div>
+    </div>
+
+
+    <script>
+        let gparent=document.addEventListener("#gparent")
+        let Parent=document.addEventListener("#Parent")
+        let Child=document.addEventListener("#Child")
+
+        gparent.addEventListener("click",(e)=>{
+            e.stopImmediatePropagation()
+            console.log("grand Parent");
+            })
+
+            Parent.addEventListener("click",(e)=>{
+            e.stopImmediatePropagation()
+            console.log("Parent");
+            })
+
+            Child.addEventListener("click",(e)=>{
+            e.stopImmediatePropagation()
+            console.log("Child");
+            })
+    </script>
+    
+</body>
+</html>

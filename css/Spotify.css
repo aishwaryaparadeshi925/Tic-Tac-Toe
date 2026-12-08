@@ -1,0 +1,98 @@
+
+body{
+    background-color: :black;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    height: 40px;
+    width: 100%;
+    background-color: black;
+    align-items: center;
+    
+
+}
+*{
+    margin: 0%;
+}
+nav>div:nth-child(1)
+{  
+    width: 550px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav>div:nth-child(1)>input
+{
+   padding: 8px 80px;
+    border-radius:15px;
+    border-color: black;
+}
+::placeholder
+{
+    color:white;
+}
+.fa-magnifying-glass{
+    top: 16px;
+    left: 700px;
+    position: absolute;
+    left: 220px;
+    
+}
+.fa-chrome{
+    position:absolute;
+    top:22px;
+    left:510px;
+    align-items: center;
+}
+nav>div:nth-child(2)
+{
+    width: 550px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+   
+}
+a{
+    text-decoration: none;
+    color :white;
+}
+nav>div:nth-child(2)>button{
+    padding :10px 25px;
+    border:20px;
+    font-weight:bolder;
+    font-size: 17px;
+}
+main{
+    height: 600px;
+    width: 400px;
+    border-color: black;
+
+}
+body>header>div:nth-child(2){
+    height: 100px;
+    width: 350px;
+    background-color: black;
+    display: flex;
+    justify-content: space-around; 
+}
+body>header>div:nth-child(2)>button{
+    height: 30px;
+    border-radius: 15px;
+}
+*{
+    margin:0%;
+
+}
+body>header>div:nth-child(3)
+{
+    height: 200px;
+    width: 350px;
+    background-color:black;
+    color:white;
+
+}
+body>header>div:nth-child(3)>button{
+    height: 30px;
+    border-radius: 15px;
+}

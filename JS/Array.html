@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=scr, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let arr=[200,300,499,1466,2000,599]
+
+        //filter method
+
+        let x=arr.filter((e)=>{
+            return e<1000;
+        })
+        console.log(x);
+
+
+        //map method
+
+
+        let gst=arr.map((e)=>{
+         return e+e*18/100;
+        })
+        console.log(gst);
+
+        //reduced method
+
+        let sum=arr.reduce((sum,occ)=>{
+            return sum+occ;
+        })
+        console.log(sum);
+        
+        
+
+
+
+        
+    </script>
+    
+</body>
+</html>

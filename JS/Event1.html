@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <h1>Todo list</h1>
+</head>
+<div>
+    <input type="text">
+    <button onclick="x()">Add</button>
+    <ol>
+
+
+    </ol>
+</div>
+<body>
+    <script>
+    let inp = document.querySelector("input");
+let btn = document.querySelector("button");
+let list = document.querySelector("ol");
+
+btn.addEventListener("click", function x() {
+    if (inp.value.trim() === "") return; // Prevents adding empty items
+
+    let li = document.createElement("li");
+    li.innerText = inp.value;
+
+    let del = document.createElement("span");
+    del.innerText = " X";
+    del.style.cursor = "pointer"; // Makes it look clickable
+    del.onclick = () => li.remove();
+
+    li.appendChild(del);   // Put the X inside the LI
+    list.appendChild(li);  // Add the LI to the list
+    
+    inp.value = "";
+});
+</script>
+
+</body>
+</html>

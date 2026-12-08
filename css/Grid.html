@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>grids in css</title>
+    <style>
+        .container {
+            background-color: aqua;
+            padding: 10px;
+            display: grid;
+            grid: template columns 10px;
+            row-gap: 30px;
+            column-gap: 10px;
+            grid-template-rows: 2fr 4fr;
+            /*fixed size auto u can give auto to all elements or how much size u want u can give for each box* if u want build resposive u can use 1fr 2fr like this*/
+            
+            /* responsive fr , fixed px , if u need just no of rows and columns use auto*/
+        }
+
+        .container div {
+            background-color: blueviolet;
+            border: 2px solid black;
+            font-size: 30px;
+            text-align: center;
+        }
+    </style>
+
+</head>
+
+<body>
+    <div class="container">
+        <div class="div div1">1</div>
+        <div>2</div>
+        <div>3 is also a div</div>
+        <div>4</div>
+        <div>5</div>
+        <div>6</div>
+        <div>7</div>
+        <div>8 is a div</div>
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Puma Navbar</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    /* Navbar container */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: black;
+      padding: 10px 20px;
+    }
+
+    /* Logo */
+    .navbar .logo {
+      color: white;
+      font-size: 24px;
+      font-weight: bold;
+      text-transform: uppercase;
+    }
+
+    /* Nav links */
+    .navbar ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+    }
+
+    .navbar ul li {
+      position: relative;
+    }
+
+    .navbar ul li a {
+      color: white;
+      text-decoration: none;
+      padding: 10px 15px;
+      display: block;
+    }
+
+    .navbar ul li a:hover {
+      background-color: red;
+    }
+
+    /* Dropdown menu */
+    .navbar ul li ul {
+      position: absolute;
+      top: 100%;
+      left: 0;
+      background-color: black;
+      display: none;
+      min-width: 180px;
+      z-index: 1000;
+    }
+
+    .navbar ul li ul li a {
+      padding: 10px;
+    }
+
+    .navbar ul li:hover ul {
+      display: block;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .navbar ul {
+        flex-direction: column;
+        display: none;
+        background-color: black;
+        width: 100%;
+      }
+
+      .navbar ul.show {
+        display: flex;
+      }
+
+      .menu-toggle {
+        display: block;
+        cursor: pointer;
+        color: white;
+        font-size: 20px;
+      }
+    }
+
+    .menu-toggle {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">Puma</div>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    <ul id="nav-links">
+      <li><a href="#">Home</a></li>
+      <li>
+        <a href="#">Men</a>
+        <ul>
+          <li><a href="#">Shoes</a></li>
+          <li><a href="#">Clothing</a></li>
+          <li><a href="#">Accessories</a></li>
+        </ul>
+      </li>
+      <li>
+        <a href="#">Women</a>
+        <ul>
+          <li><a href="#">Shoes</a></li>
+          <li><a href="#">Clothing</a></li>
+          <li><a href="#">Accessories</a></li>
+        </ul>
+      </li>
+      <li>
+        <a href="#">Kids</a>
+        <ul>
+          <li><a href="#">Shoes</a></li>
+          <li><a href="#">Clothing</a></li>
+        </ul>
+      </li>
+      <li><a href="#">Sale</a></li>
+    </ul>
+  </nav>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById("nav-links").classList.toggle("show");
+    }
+  </script>
+
+</body>
+</html>
